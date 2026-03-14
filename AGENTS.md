@@ -48,6 +48,7 @@ Skills use YAML frontmatter with `allowed-tools` — this is required by Cursor 
 | `sentry-pr-code-review` | Review PRs for issues detected by Seer Bug Prediction |
 | `sentry-fix-issues` | Find and fix Sentry issues using MCP |
 | `sentry-create-alert` | Create Sentry alerts using the workflow engine API |
+| `mac-mini-command` | Send commands to a Mac mini over SSH |
 
 ### Authoring Skills
 | Skill | Description |
